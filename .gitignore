@@ -1,0 +1,26 @@
+# --- Virtual Environments ---
+.venv/
+venv/
+ENV/
+env/
+
+# --- Build & Local Launch Files ---
+.vscode/launch.json
+.vscode/tasks.json
+.idea/
+*.launch
+*.tasks
+.local/
+
+# --- Python Compiled & Runtime Cache ---
+__pycache__/
+*.py[cod]
+*$py.class
+*.bak
+*.swp
+*~
+
+# --- System & Log Outputs ---
+*.log
+.DS_Store
+Thumbs.db
